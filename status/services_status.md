@@ -2,23 +2,23 @@
 
 This report is generated automatically by GitHub Actions once every week.
 
-**Last checked:** 2026-11-22 05:35 UTC
+**Last checked:** 2026-11-29 06:06 UTC
 
 | Institution | Service | Status | HTTP | Response (ms) | Folders | Total Services | MapServer | FeatureServer | ImageServer | Other | Total Layers |
 |---|---|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | ATR/BPN | GISTARU | ⌛ Timeout | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| BIG | BIG | ✅ Online | 200 | 1091 | 15 | 78 | 73 | 5 | 0 | 0 | 983 |
-| BIG | BIG Batas Desa | ✅ Online | 200 | 1061 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| BIG | BIG CTSRT | ✅ Online | 200 | 1256 | 0 | 134 | 1 | 0 | 133 | 0 | 0 |
-| BIG | BIG PTRA Hidrogeologi | ✅ Online | 200 | 1070 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| BIG | KSP (Satu Peta) | ✅ Online | 200 | 985 | 0 | 7 | 7 | 0 | 0 | 0 | 0 |
+| BIG | BIG | ✅ Online | 200 | 1434 | 15 | 78 | 73 | 5 | 0 | 0 | 983 |
+| BIG | BIG Batas Desa | ✅ Online | 200 | 1402 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| BIG | BIG CTSRT | ✅ Online | 200 | 1597 | 0 | 134 | 1 | 0 | 133 | 0 | 0 |
+| BIG | BIG PTRA Hidrogeologi | ✅ Online | 200 | 1402 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| BIG | KSP (Satu Peta) | ✅ Online | 200 | 1431 | 0 | 7 | 7 | 0 | 0 | 0 | 0 |
 | BKPM | Geoportal BKPM | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | BMKG | BMKG Data Cuaca | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| BMKG | BMKG GIS | ✅ Online | 200 | 809 | 47 | 192 | 119 | 72 | 0 | 1 | 955 |
+| BMKG | BMKG GIS | ✅ Online | 200 | 1287 | 47 | 192 | 119 | 72 | 0 | 1 | 955 |
 | BMKG | BMKG Nowcasting | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | BPS | SP2020 Online | ⚠️ Failure | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | DKI Jakarta | JAKARTASATU | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ESDM | Data Migas | ✅ Online | 200 | 1036 | 4 | 51 | 43 | 2 | 1 | 5 | 110 |
+| ESDM | Data Migas | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ESDM | GeoService 4 | ⚠️ Response is not JSON | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ESDM | GeoService 5 | ⚠️ Response is not JSON | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ESDM | Geoportal Geologi | ⚠️ Response is not JSON | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -31,7 +31,7 @@ This report is generated automatically by GitHub Actions once every week.
 | KLHK | PKG | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | KLHK | SIGAP | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | KLHK | SIPPEG | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Kabupaten Bogor | Geoportal Kabupaten Bogor | ✅ Online | 200 | 898 | 11 | 90 | 42 | 29 | 0 | 19 | 447 |
+| Kabupaten Bogor | Geoportal Kabupaten Bogor | ✅ Online | 200 | 3431 | 11 | 90 | 42 | 29 | 0 | 19 | 430 |
 | Kota Depok | Geoportal Kota Depok | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Kota Semarang | Geoportal Kota Semarang | ❌ Connection Error | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Kota Tangerang | Geoportal Kota Tangerang | ⌛ Timeout | - | - | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
